@@ -41,7 +41,7 @@
   * [6.1. Trilha Sonora](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/6.-%C3%81udio#61-trilha-sonora)
   * [6.2. Efeitos Sonoros](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/6.-%C3%81udio#62-efeitos-sonoros)
   * [6.3. Ambiente Sonoro](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/6.-%C3%81udio#64-ambiente-sonoro)
-  * [7. Progresso e Salvamento](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/7.-Progresso-e-Salvamento)
+* [7. Progresso e Salvamento](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/7.-Progresso-e-Salvamento)
   * [7.1. Sistema de Progressão](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/7.-Progresso-e-Salvamento#71-sistema-de-progress%C3%A3o)
   * [7.2. Sistema de Salvamento](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/7.-Progresso-e-Salvamento#72-sistema-de-salvamento)
 * [8. Monetização](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/8.-Monetiza%C3%A7%C3%A3o)
