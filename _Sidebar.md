@@ -5,7 +5,6 @@
 * [Estrutura do Documento](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki#estrutura-do-documento)
 * [Como Utilizar](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki#como-utilizar)
 * [Sumário](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/10.-Conclus%C3%A3o#101-sum%C3%A1rio)
-* [1. Informações Gerais](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)
 * [1. Informações Gerais](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#1-informa%C3%A7%C3%B5es-gerais)
 * [1.1. Título do Jogo](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
 * [1.2. Plataforma](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#12-plataforma)
