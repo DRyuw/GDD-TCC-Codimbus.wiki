@@ -1,5 +1,5 @@
 * [Home](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki)
- >*[GDD Template](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki#gdd-template)
+* [GDD Template](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki#gdd-template)
 * [Objetivo](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki#objetivo)
 * [Para quem é destinado](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki#para-quem-%C3%A9-destinado)
 * [Estrutura do Documento](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki#estrutura-do-documento)
