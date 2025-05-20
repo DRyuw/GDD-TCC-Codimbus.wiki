@@ -5,3 +5,12 @@ Este repositório contém um template completo para um Documento de Design de Jo
 O objetivo desse repositório é documentar o nosso processo de criação do jogo Talassofobia, mostrando detalhadamente desde a história até as partes visuais, mostrando a criação dos cenários, esboços do personagem principal e inimigos.
 
 * # **Para quem é destinado**
+
+
+* # **Estrutura do Documento**
+
+
+* # **Como utilizar**
+
+
+* # **Sumário**
