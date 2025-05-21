@@ -45,7 +45,6 @@
   * [7.2. Sistema de Salvamento](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/7.-Progresso-e-Salvamento#72-sistema-de-salvamento)
 * [8. Monetização](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/8.-Monetiza%C3%A7%C3%A3o)
   * [8.1. Modelo de Negócio](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/8.-Monetiza%C3%A7%C3%A3o#81-modelo-de-neg%C3%B3cio)
-  * [8.2. Itens Pagos](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/8.-Monetiza%C3%A7%C3%A3o#82-itens-pagos)
 * [9. Testes e Qualidade](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/9.-Testes-e-Qualidade)
   * [9.1. Testes de Jogo](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/9.-Testes-e-Qualidade#91-testes-de-jogo)
   * [9.2. Feedback dos Jogadores](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/9.-Testes-e-Qualidade#92-feedback-dos-jogadores)
