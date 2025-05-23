@@ -48,6 +48,6 @@
 * [9. Testes e Qualidade](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/9.-Testes-e-Qualidade)
   * [9.1. Testes de Jogo](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/9.-Testes-e-Qualidade#91-testes-de-jogo)
   * [9.2. Feedback dos Jogadores](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/9.-Testes-e-Qualidade#92-feedback-dos-jogadores)
-* [10. Conclusão](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/10.-Conclus%C33o)
+* [10. Conclusão](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/10.-Conclusão#101-sum%C3%Aio)
   * [10.1. Sumário](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/10.-Conclus%C3%A3o#101-sum%C3%Aio)
   * [10.2. Próximos Passo](https://github.com/DRyuw/GDD-TCC-Codimbus/wiki/10.-Conclus%C3%A3o#102-pr%C3%B3ximos-passos)
